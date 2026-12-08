@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.0.2 - 2026-12-08
+
+### Security
+
+- Publish Packagist-matching tag **`1.0.2`** (no `v` prefix) as a GitHub immutable release so Plumb can lock the Composer version tag.
+
 ## 1.0.1 - 2026-12-08
 
 ### Security
