@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.0.1 - 2026-12-08
+
+### Security
+
+- Enabled **GitHub immutable releases** so the published release tag is locked after publish.
+
+### Fixed
+
+- **Lean Composer dist** — ensure `phpstan.neon` and other development-only files stay out of the Packagist archive via `.gitattributes` `export-ignore` (already configured; shipped in this release so Plumb re-scores the latest version).
+
 ## Unreleased
 
 - README: banner + screenshots (absolute URLs), Filament plugin directory notes, informational / dev-environment messaging.

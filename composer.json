@@ -1,7 +1,7 @@
 {
     "name": "mominalzaraa/filament-composer-release-notifier",
-    "version": "1.0.0",
-    "description": "Filament plugin: Packagist or GitHub version comparison for composer.json / composer.lock, dashboard widget + resource, optional mail — informational only (no composer update).",
+    "version": "1.0.1",
+    "description": "Filament plugin: Packagist or GitHub version comparison for composer.json / composer.lock, dashboard widget + resource, optional mail \u2014 informational only (no composer update).",
     "type": "library",
     "keywords": [
         "mominalzaraa",
